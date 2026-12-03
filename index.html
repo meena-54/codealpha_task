@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Fitness Tracker</h1>
+            <p>Track your daily activities and progress</p>
+        </header>
+
+        <section class="dashboard">
+            <h2>Today's Summary</h2>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Steps</h3>
+                    <p id="total-steps">0</p>
+                    <span>Daily Goal: 10,000</span>
+                    <div class="progress">
+                        <div id="steps-progress"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Calories Burned</h3>
+                    <p id="total-calories">0</p>
+                    <span>Daily Goal: 500</span>
+                    <div class="progress">
+                        <div id="calories-progress"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Workout Time</h3>
+                    <p id="total-time">0 min</p>
+                    <span>Daily Goal: 60 min</span>
+                    <div class="progress">
+                        <div id="time-progress"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="activity-form">
+            <h2>Log Your Activity</h2>
+
+            <form id="fitness-form">
+
+                <label for="activity-type">Activity Type</label>
+                <select id="activity-type" required>
+                    <option value="">Select Activity</option>
+                    <option value="Walking">Walking</option>
+                    <option value="Running">Running</option>
+                    <option value="Cycling">Cycling</option>
+                    <option value="Gym">Gym</option>
+                    <option value="Yoga">Yoga</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="steps">Steps</label>
+                <input type="number" id="steps"
+                    min="0" placeholder="Enter steps">
+
+                <label for="duration">Workout Duration (minutes)</label>
+                <input type="number" id="duration"
+                    min="0" placeholder="Enter duration" required>
+
+                <label for="calories">Calories Burned</label>
+                <input type="number" id="calories"
+                    min="0" placeholder="Enter calories">
+
+                <button type="submit">Add Activity</button>
+
+            </form>
+        </section>
+
+        <section class="activity-history">
+            <h2>Activity History</h2>
+            <div id="activity-list">
+                <p>No activities recorded yet.</p>
+            </div>
+        </section>
+
+        <section class="weekly-summary">
+            <h2>Weekly Progress</h2>
+            <div id="weekly-chart" class="weekly-chart"></div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
